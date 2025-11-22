@@ -1,0 +1,164 @@
+ * {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        color: white;
+        background-color: rgb(0, 0, 33);
+        /* background-image: linear-gradient(135deg, #667eea 0%, #764ba2 100%); */
+        font-family: "Libertinus Sans", sans-serif;
+      }
+      nav{
+         display: flex;
+         flex-direction: row;
+         justify-content: space-around;
+         align-items: center;
+         padding: 1.5rem;
+         background-color: rgb(18, 18, 82);
+         /* background-image: linear-gradient(135deg, #8198ff 0%, #5a4074 100%); */
+         font-weight: 800;
+         font-size: 1.2rem;
+         transition: color ;
+        }
+        /* nav:hover{
+          background-color: black;
+        } */
+        .left{
+          font-size: 1.5rem;
+        }
+        .Page{
+          display: flex;
+          justify-content:row;
+          gap: 2.5rem;
+          font-weight: 600;
+          list-style: none;
+        }
+        a{
+          text-decoration: none;
+          color: white;
+        }
+        
+        .Firstsection{
+          display: flex;
+          justify-content: space-around;
+          /* align-items: center ; */
+          margin: px 0;
+        }
+        a:hover{
+          color: rgb(121, 121, 177);
+          font-size: 1.1rem;
+        }
+        .Firstsection > div{
+          width: 30%;
+        }
+        #element{
+           color: rgb(133, 179, 208);
+           font-weight: bold;
+           font-style: italic;
+        }
+        
+        .leftsection{
+          font-size: 3rem;
+          
+          margin:120px 100px;
+        }
+        .rightsection img{
+          width: 500px;
+          margin: 50px 0;
+        } 
+        .purple{
+         color: rgb(133, 179, 208);
+      }
+
+      .sectionSection{
+          max-width: 80vw;
+          margin: auto;
+          height: 80vh;
+
+      }
+      .text-grey{
+         color: gray;
+      }
+      .sectionSection h1{
+         font-size: 1.9rem;
+      }
+       section hr{
+         background-color: blue;
+         border: 0;
+         height: 1.2px;
+        margin: 100px -28px;
+      }
+      .sectionSection .box{
+          background-color: white;
+          /* margin: 55px 130px; */
+          height: 2px;
+          margin: 56px 0;
+          width: 80vw;
+          display: flex;
+      }
+      .sectionSection .vertical{
+         background-color: #fff;
+         width: 1px;
+         height: 95px;
+         margin: 0 120px;
+      }
+      .image-top{
+         width: 30px;
+         position: relative;
+         top: -35px;
+         left: -9px;
+      }
+      .vertical-desc{
+        position: relative;
+        margin: auto;
+        top: 78px;
+        right: -6px;
+        font-size: 9px;
+        width: 150px;
+        color: gray;
+      }
+
+    .vertical-text  {
+      position: relative;
+      top: 64px;
+      right: -9px;
+      width: 150px;
+      font-weight: bold;
+    }
+    footer{
+       background-color:rgb(11, 16, 20);
+    }
+    .footer{
+       display: flex;
+      padding: 20px 120px;
+      justify-content: space-evenly;
+    }
+    footer ul{
+       list-style: none;
+    }
+    .footer > div{
+       width: 230px;
+    }
+
+    .text-last{
+           text-align: center;
+           padding: 26px 78px;
+           color: #d2bcbc;
+           font-size: 1.1rem;  
+    }
+
+    button{
+      padding: 10px 13px;
+      border-radius: 10px;
+      border: none;
+      outline: none;
+      font-size: 1rem;
+      margin-top: 25px;
+      font-weight: 300;
+    }
+    button:hover{
+      background-color: rgb(5, 18, 13);
+      color: rgb(234, 226, 226);
+      padding:8px 10px;
+      border: 1px solid white;
+    }
